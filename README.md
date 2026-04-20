@@ -1,2 +1,2 @@
-# gpu-determinism-benchmark
-exploration of quantifying determinism on real-time gpus
+# jetson-kernel-microbenchmarks
+kernel performance testing on jetson AGX Orin
